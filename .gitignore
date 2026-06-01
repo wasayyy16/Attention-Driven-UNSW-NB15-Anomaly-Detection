@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# Data files
+*.parquet
+*.csv
+*.tsv
+
+# Output files
+*.png
+*.pdf
+*.log
+
+# System files
+.DS_Store
+.idea/
+.vscode/
